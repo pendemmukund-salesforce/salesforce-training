@@ -1,0 +1,86 @@
+day 3 - data modeling
+
+1. difference between app, object, record, and field
+
+app
+
+an app is a collection of related tools and objects used for a specific work. for example, a college management app can contain student details, faculty details, and attendance details in one place.
+
+object
+
+an object is like a table that stores similar type of information. for example, student object stores all student related data.
+
+record
+
+a record is a single entry inside an object. for example, one student’s information like name, roll number, and branch is one record.
+
+field
+
+a field is a single piece of information inside a record. for example, student name, phone number, and email are fields.
+
+
+2. standard vs custom objects
+
+standard objects are already provided by salesforce. examples are account, contact, and lead. these are common objects used in many companies.
+
+custom objects are created by users based on their needs. for example, a college can create custom objects like student, faculty, or course to store their own data.
+
+
+3. my college data model
+
+objects
+
+student
+
+faculty
+
+course
+
+attendance
+
+relationships
+
+one faculty teaches many courses.
+
+one course has many students.
+
+one student has many attendance records.
+
+diagram/image
+
+faculty → course → student → attendance
+
+
+4. formula fields
+
+formula fields automatically calculate values using formulas without manual work.
+
+example:
+
+if total marks are 500 and student scored 450, percentage formula can calculate the percentage automatically.
+
+formula:
+
+(450/500)*100
+
+this helps to reduce mistakes and saves time.
+
+
+5. validation rules
+
+validation rules are used to stop wrong data from being entered into the system.
+
+example:
+
+phone number should contain only 10 digits.
+
+another example:
+
+student age should not be less than 16.
+
+this helps to keep the data correct and clean.
+
+
+6. reflection
+
+structured enterprise data is important because it helps companies store information in an organized way. it makes searching, updating, and managing data easier. it also helps employees work faster and reduce mistakes in daily work.
